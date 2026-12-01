@@ -71,7 +71,7 @@
     m.appendChild(draftLine());
     var upSlot = h('div'); m.appendChild(upSlot); MK.updater.auto(upSlot);
     var bkSlot = h('div'); m.appendChild(bkSlot);
-    var quick = [['new', 'plus', 'نشاط جديد', 'ثلاثون قالبًا'], ['ww', 'upload', 'من Wordwall', 'الصق نص نشاطك فيُنشأ هنا'], ['acts', 'folder', 'أنشطتي', 'كل أنشطتك مرتبة بالدروس'], ['profile', 'users', 'ملفي وشُعَبي', 'بياناتك والطلاب'], ['samples', 'copy', 'أمثلة جاهزة', 'جرّب قبل أن تصنع']];
+    var quick = [['new', 'plus', 'نشاط جديد', 'واحد وثلاثون قالبًا'], ['ww', 'upload', 'من Wordwall', 'الصق نص نشاطك فيُنشأ هنا'], ['acts', 'folder', 'أنشطتي', 'كل أنشطتك مرتبة بالدروس'], ['profile', 'users', 'ملفي وشُعَبي', 'بياناتك والطلاب'], ['samples', 'copy', 'أمثلة جاهزة', 'جرّب قبل أن تصنع']];
     m.appendChild(h('div', { class: 'quick' }, quick.map(function (q) {
       return h('button', { type: 'button', class: 'quick-btn', onclick: function () { if (q[0] === 'ww') MK.openWordwall(function (act) { openEditor(act, true); editorDirty = true; }); else go(q[0]); } }, h('span', { class: 'ico' }, MK.icon(q[1])), h('strong', null, q[2]), h('span', null, q[3]));
     })));
